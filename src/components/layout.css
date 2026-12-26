@@ -657,17 +657,6 @@ input[type='text'] {
   text-decoration: none
 }
 
-/*.fb_edge_comment_widget.fb_iframe_widget { display: none !important }*/
-
-.fbLikeContainer {
-  overflow: hidden;
-}
-
-.fb-like {
-  overflow: hidden;
-  height: 20px;
-}
-
 
 
 

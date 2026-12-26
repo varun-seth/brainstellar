@@ -4,7 +4,6 @@ import { graphql, Link } from 'gatsby'
 import Layout from '../components/layout'
 import { Helmet } from "react-helmet";
 import Button from '../components/Button';
-import FacebookComments from '../components/FacebookComments';
 import Seo from '../components/seo';
 import he from 'he';
 const cheerio = require('cheerio');
@@ -166,7 +165,6 @@ export default function Puzzle({ data, pageContext }) {
           } />
         }
 
-        <FacebookComments puzzleId={puzzle.puzzleId} />
 
 
         <br />
